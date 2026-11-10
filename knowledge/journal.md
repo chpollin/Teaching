@@ -23,6 +23,10 @@ authors: ["Christopher Pollin"]
 
 Chronological record of decisions, deviations, and writing sessions. Append-only. Newest entries on top. Entries before 2026-10-15 belong to the former DH Developer Skriptum direction.
 
+## 2026-11-10 Published tree limited to docs/
+
+GitHub Pages used the repository root of `master` as source, contrary to `architecture.md`, so `knowledge/`, `CLAUDE.md`, `_legacy/`, the chapter sources and the build files were public and the built site under `/Teaching/docs/` could not resolve its `/Teaching/` asset paths. The intended fix is the Pages source `master` with folder `/docs`, a repository setting left to the author. To keep the built site free of dead links under that source, the footer licence link in the four `site/` templates now points at `LICENSE-CC-BY` on GitHub, and `npm run build` regenerated the HTML in `docs/` with that link as the only change. The data files were left at their committed state, because the Windows build only changed their line endings. `npm run validate` passed. Served locally under `/Teaching/` from `docs/`, the start page, chapters, assets and data answered 200, `knowledge/`, `CLAUDE.md`, `_legacy/`, `build.mjs`, `units/` and `workshops/` answered 404, and a static check of all local references found only the `/Teaching/about/` navigation link without a target, which was already dead and is left to the author. Not pushed.
+
 ## 2026-11-10 Repository maintenance
 
 A maintenance pass compared the knowledge base with Git and the working tree. The working tree was clean and `master` matched `origin/master`. `plan.md` still named the VetMedAI WS4 example as reuse candidate although the verification unit of 2026-10-17 had been selected and prepared. It now records that unit as the selected one and the website material entry as the next open step. The journal carries the project name Teaching. `npm run validate` passed. GitHub Pages serves the repository root of `master` with `.nojekyll`, so `knowledge/`, `CLAUDE.md` and `_legacy/` are publicly reachable and the root address returns 404. This was reported to the author and not changed.

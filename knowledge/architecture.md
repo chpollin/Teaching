@@ -13,7 +13,7 @@ template:
   alias: https://dhcraft.org/Promptotyping/#promptotyping-document-architecture
 status: active
 created: 2026-05-14
-updated: 2026-05-14
+updated: 2026-11-10
 language: en
 version: 0.1
 authors: ["Christopher Pollin"]
@@ -155,7 +155,7 @@ A chapter's `vault_backing:` field declares which vault documents informed the c
 
 ## Deployment
 
-GitHub Pages serves `docs/` from `master`. Deploy steps:
+GitHub Pages serves `docs/` from `master`, so only the built site is public; `knowledge/`, `CLAUDE.md`, `_legacy/`, `chapters/`, `units/`, `workshops/` and the build files stay in the repository. The Pages source must therefore be the branch `master` with the folder `/docs`. Until 2026-11-10 it was the repository root, which published the whole repository and left the root address without a page. The footer licence link points at the licence file on GitHub, because it lies outside `docs/`. Deploy steps:
 
 1. Run `npm run build`.
 2. Commit the changes to `docs/`.
