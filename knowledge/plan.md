@@ -8,7 +8,7 @@ method:
   url: https://dhcraft.org/Promptotyping/
 status: active
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-11-10
 language: en
 ---
 
@@ -30,9 +30,9 @@ The repository contains a chapter renderer, historical course sources and worksh
 | Verify and present | Unit and locally generated pages | Read-back of text, links, desktop and narrow-screen behaviour | Technical evidence and remaining subject decisions are reported |
 | Publish the accepted scope | Identified source state and explicit human acceptance | A published unit and reachable entry | Publication is authorised and the deployed targets are checked |
 
-## Reuse candidate
+## Selected unit
 
-The VetMedAI WS4 example from a source image to structured data is a candidate because it connects AI use, data modelling and source verification. Before selecting it, inspect the original slides, notes, data, public source and rights. This candidate is a proposal. No completed OER adaptation or existing ai-literacies repository is assumed.
+On 2026-10-17 the first two steps were carried out with the KCE draft on verification, validation and acceptance. The resulting unit is [`units/verification-validation-acceptance-de.md`](../units/verification-validation-acceptance-de.md), listed in the local [material entry](../units/README.md). It is a draft without author review, subject acceptance or publication. The next open step is the website material entry under Integration. No existing ai-literacies repository is assumed.
 
 ## Existing implementation contracts
 

@@ -1,7 +1,7 @@
 ---
-title: "DH Developer Skriptum — Journal"
+title: Journal
 project:
-  name: dh-developer-skriptum
+  name: Teaching
   repository: https://github.com/chpollin/Teaching
 method:
   name: Promptotyping
@@ -13,15 +13,19 @@ template:
   alias: https://dhcraft.org/Promptotyping/#promptotyping-document-journal
 status: active
 created: 2026-05-14
-updated: 2026-10-17
+updated: 2026-11-10
 language: en
 version: 0.1
 authors: ["Christopher Pollin"]
 ---
 
-# DH Developer Skriptum — Journal
+# Journal
 
-Chronological record of decisions, deviations, and writing sessions. Append-only. Newest entries on top.
+Chronological record of decisions, deviations, and writing sessions. Append-only. Newest entries on top. Entries before 2026-10-15 belong to the former DH Developer Skriptum direction.
+
+## 2026-11-10 Repository maintenance
+
+A maintenance pass compared the knowledge base with Git and the working tree. The working tree was clean and `master` matched `origin/master`. `plan.md` still named the VetMedAI WS4 example as reuse candidate although the verification unit of 2026-10-17 had been selected and prepared. It now records that unit as the selected one and the website material entry as the next open step. The journal carries the project name Teaching. `npm run validate` passed. GitHub Pages serves the repository root of `master` with `.nojekyll`, so `knowledge/`, `CLAUDE.md` and `_legacy/` are publicly reachable and the root address returns 404. This was reported to the author and not changed.
 
 ## 2026-10-17 Verification exercise simplified
 
