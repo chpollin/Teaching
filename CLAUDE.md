@@ -1,6 +1,6 @@
 # Teaching agent instructions
 
-Work from `knowledge/INDEX.md`, `knowledge/handoff.md`, `knowledge/project.md`, and the documents relevant to the task. Current editorial requirements are in `knowledge/specification.md`, the academic website contract in `knowledge/integration.md`, and implementation dependencies in `knowledge/plan.md`.
+Work from `knowledge/INDEX.md`, the beginning of `knowledge/journal.md` (`## Open`), `knowledge/project.md`, and the documents relevant to the task. Current editorial requirements are in `knowledge/specification.md`, the academic website contract in `knowledge/integration.md`, and implementation dependencies in `knowledge/plan.md`.
 
 ## Author decisions
 
@@ -15,7 +15,7 @@ Apply these decisions when reading the retained textbook-era documents. Their ch
 - Read original sources before adding or correcting cited claims. Separate source findings, adaptations and observed behaviour.
 - Describe the current stage accurately. A draft, validation result, professional acceptance and publication are separate events.
 - Explain the purpose of a local adaptation when an existing KCE or method resource already covers the topic.
-- Record a coherent integration in `knowledge/journal.md`. Process received handoff points into their responsible source and remove them from the inbox after integration.
+- Record a coherent integration in `knowledge/journal.md`. Keep `## Open` at the top of the journal current, and move durable content from it into its responsible source.
 
 ## Material and publication boundaries
 

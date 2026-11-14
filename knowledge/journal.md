@@ -23,6 +23,14 @@ authors: ["Christopher Pollin"]
 
 Chronological record of decisions, deviations, and writing sessions. Append-only. Newest entries on top. Entries before 2026-10-15 belong to the former DH Developer Skriptum direction.
 
+## Open
+
+Nothing open.
+
+## 2026-11-14 Handoff file dissolved into the journal
+
+By decision of the operator of 2026-11-14 the knowledge base no longer keeps `handoff.md`. The journal opens with `## Open`, which holds what the next session needs to continue. The handoff file was empty, so nothing was carried over and `## Open` reads `Nothing open.`. `CLAUDE.md`, `INDEX.md` and `plan.md` no longer name the file. Earlier entries keep their mention of it as history.
+
 ## 2026-11-10 Published tree limited to docs/
 
 GitHub Pages used the repository root of `master` as source, contrary to `architecture.md`, so `knowledge/`, `CLAUDE.md`, `_legacy/`, the chapter sources and the build files were public and the built site under `/Teaching/docs/` could not resolve its `/Teaching/` asset paths. The intended fix is the Pages source `master` with folder `/docs`, a repository setting left to the author. To keep the built site free of dead links under that source, the footer licence link in the four `site/` templates now points at `LICENSE-CC-BY` on GitHub, and `npm run build` regenerated the HTML in `docs/` with that link as the only change. The data files were left at their committed state, because the Windows build only changed their line endings. `npm run validate` passed. Served locally under `/Teaching/` from `docs/`, the start page, chapters, assets and data answered 200, `knowledge/`, `CLAUDE.md`, `_legacy/`, `build.mjs`, `units/` and `workshops/` answered 404, and a static check of all local references found only the `/Teaching/about/` navigation link without a target, which was already dead and is left to the author. Not pushed.

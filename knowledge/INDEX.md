@@ -19,11 +19,10 @@ Teaching maintains learning materials shared across university courses and works
 ## Current reading path
 
 1. [Project](project.md) establishes purpose, audience and project relationships.
-2. [Handoff](handoff.md) records any received input awaiting integration.
+2. [Journal](journal.md) opens with `## Open`, what the next session needs to continue, and records the provenance of integrated changes.
 3. [Specification](specification.md) defines content areas, learning units and acceptance.
 4. [Integration](integration.md) defines the academic website relationship.
 5. [Plan](plan.md) describes the pending implementation sequence.
-6. [Journal](journal.md) records the provenance of integrated changes.
 
 ## Existing implementation and source documents
 

@@ -42,4 +42,3 @@ The existing chapter format and renderer remain active until a separately checke
 
 - [Specification](specification.md)
 - [Integration](integration.md)
-- [Handoff](handoff.md)
