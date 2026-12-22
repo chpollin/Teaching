@@ -1,0 +1,14 @@
+# The teaching site builds into docs/. Also protect a root-based Pages build.
+exclude:
+  - "*.md"
+  - knowledge
+  - chapters
+  - site
+  - units
+  - workshops
+  - build.mjs
+  - package.json
+  - package-lock.json
+  - serve.py
+  - LICENSE-CC-BY
+  - LICENSE-MIT
